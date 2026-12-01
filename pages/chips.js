@@ -5,7 +5,7 @@
 <div class="chip-grid">
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="TCAS-II" referrerpolicy="no-referrer" src="images/chips_2025_tcas2-ir-uwb-tx.png"/></div>
+<div class="chip-img-wrap"><img alt="TCAS-II" referrerpolicy="no-referrer" src="images/chips_2025_tcas2-ir-uwb-tx.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">High-Speed IR-UWB Transmitter with a Power-Gating Technique and advanced modulation technique</div>
 <span class="chip-badge">25' TCAS-II</span>
@@ -13,7 +13,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="MWTL" referrerpolicy="no-referrer" src="images/chips_2025_mwtl-sliding-if-rx.png"/></div>
+<div class="chip-img-wrap"><img alt="MWTL" referrerpolicy="no-referrer" src="images/chips_2025_mwtl-sliding-if-rx.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">Ultra Low Power Sliding-IF Receiver</div>
 <span class="chip-badge">25' MWTL</span>
@@ -21,7 +21,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="JSSC Samsung" referrerpolicy="no-referrer" src="images/chips_2025_jssc-samsung-radar-transceiver.png"/></div>
+<div class="chip-img-wrap"><img alt="JSSC Samsung" referrerpolicy="no-referrer" src="images/chips_2025_jssc-samsung-radar-transceiver.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">IR-UWB Radar Transceiver for Child Presence Detection and Precision Positioning</div>
 <span class="chip-badge">25' JSSC (Invited) designed from Samsung</span>
@@ -29,7 +29,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="TbioCaS" referrerpolicy="no-referrer" src="images/chips_2024_tbiocas-astsk-transceiver.png"/></div>
+<div class="chip-img-wrap"><img alt="TbioCaS" referrerpolicy="no-referrer" src="images/chips_2024_tbiocas-astsk-transceiver.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">Amplitude and Synchronized Time Shift Keying IR-UWB Transceiver IC  for BCI Application</div>
 <span class="chip-badge">24' TbioCaS</span>
@@ -37,7 +37,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap chip-only"><img alt="ACCESS" referrerpolicy="no-referrer" src="images/chips_2024_access-active-sampler.png"/></div>
+<div class="chip-img-wrap chip-only"><img alt="ACCESS" referrerpolicy="no-referrer" src="images/chips_2024_access-active-sampler.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">High Speed Active Sampler with distortion cancellation technique</div>
 <span class="chip-badge">24' ACCESS (extended version of the 22' TCAS2)</span>
@@ -45,7 +45,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="ISSCC JSSC Samsung" referrerpolicy="no-referrer" src="images/chips_2023_isscc-jssc-samsung-802154z-soc.png"/></div>
+<div class="chip-img-wrap"><img alt="ISSCC JSSC Samsung" referrerpolicy="no-referrer" src="images/chips_2023_isscc-jssc-samsung-802154z-soc.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">802.15.4z Fully Integrated UWB Transceiver SoC</div>
 <span class="chip-badge">23' ISSCC &amp; 23' JSSC (Invited) designed from Samsung</span>
@@ -85,7 +85,7 @@
 </div>
 
 <div class="chip-card">
-<div class="chip-img-wrap"><img alt="Digitalized MPPM" referrerpolicy="no-referrer" src="images/chips_2019_jssc-digitalized-mppm.png"/></div>
+<div class="chip-img-wrap"><img alt="Digitalized MPPM" referrerpolicy="no-referrer" src="images/chips_2019_jssc-digitalized-mppm.jpg"/></div>
 <div class="chip-desc">
 <div class="chip-title">Digitalized - Multi Pulse Position Modulation Transceiver IC</div>
 <span class="chip-badge">19' IEEE JSSC</span>

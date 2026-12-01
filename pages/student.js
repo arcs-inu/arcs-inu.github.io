@@ -37,7 +37,7 @@
 <div class="sec-head">Undergraduate students</div>
 <div class="card">
 <div class="profile-row">
-<img alt="Youngchan Kim" class="profile-img" referrerpolicy="no-referrer" src="images/student_youngchan-kim.png"/>
+<img alt="Youngchan Kim" class="profile-img" referrerpolicy="no-referrer" src="images/student_youngchan-kim.jpg"/>
 <div class="profile-info">
 <h3>Youngchan Kim</h3>
 <p>Intern (Master’s Degree admission expected in 2027)</p>

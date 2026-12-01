@@ -11,12 +11,12 @@
 <p style="font-size:1rem; font-weight:700; color:#000000;">연락하는 것을 두려워 하지 마시고 편하게 면담 신청해주시기 바랍니다. 🙏</p>
 <div class="divider"></div>
 <div class="sec-head" style="justify-content:flex-start; text-align:left; color:var(--dodger-dark); font-size:1.65rem;">Research Overview</div>
-<img alt="Research Overview" referrerpolicy="no-referrer" src="images/research_overview.png" style="width:100%; border-radius:12px;"/>
+<img alt="Research Overview" referrerpolicy="no-referrer" src="images/research_overview.jpg" style="width:100%; border-radius:12px;"/>
 </div>
 
 <div class="card">
 <div class="sec-head">1. High-Data-Rate Wireless Communication &amp; Transceiver IC</div>
-<img alt="High-Data-Rate Wireless Communication &amp; Transceiver IC" referrerpolicy="no-referrer" src="images/research_theme1-high-data-rate.png" style="width:100%; border-radius:12px;"/>
+<img alt="High-Data-Rate Wireless Communication &amp; Transceiver IC" referrerpolicy="no-referrer" src="images/research_theme1-high-data-rate.jpg" style="width:100%; border-radius:12px;"/>
 <div class="research-details">
 <h4>Abstract</h4>
 <p>This research focuses on high-speed and energy-efficient IR-UWB wireless transceivers utilizing multi-dimensional modulation techniques. By combining Amplitude (PAM) and Phase (PSK) modulation schemes with a 65 nm CMOS process, the proposed system achieves multi-gigabit data transmission. The architecture also explores frequency-domain modulation extensions (FSK) to improve spectral efficiency for low-power wireless communication systems.</p>
@@ -32,7 +32,7 @@
 
 <div class="card">
 <div class="sec-head">2. Integrated 3D Sensing &amp; High-Precision Localization IC</div>
-<img alt="Integrated 3D Sensing &amp; High-Precision Localization IC" referrerpolicy="no-referrer" src="images/research_theme2-3d-sensing.png" style="width:100%; border-radius:12px;"/>
+<img alt="Integrated 3D Sensing &amp; High-Precision Localization IC" referrerpolicy="no-referrer" src="images/research_theme2-3d-sensing.jpg" style="width:100%; border-radius:12px;"/>
 <div class="research-details">
 <h4>Abstract</h4>
 <p>This research presents an integrated IR-UWB sensing and localization IC designed for 3D spatial estimation. By combining time-delay-based Tx beamforming and multi-array Rx architectures, the system enables simultaneous azimuth, elevation angle (AoA), and distance measurements. The ultra-low-power time-domain processing structure utilizes TDoA and TDC/DTC modules to achieve high precision with low power consumption.</p>
@@ -49,7 +49,7 @@
 
 <div class="card">
 <div class="sec-head">3. Wireless Integrated Sensing and Communication (ISAC) System</div>
-<img alt="Wireless Integrated Sensing and Communication (ISAC) System" referrerpolicy="no-referrer" src="images/research_theme3-isac.png" style="width:100%; border-radius:12px;"/>
+<img alt="Wireless Integrated Sensing and Communication (ISAC) System" referrerpolicy="no-referrer" src="images/research_theme3-isac.jpg" style="width:100%; border-radius:12px;"/>
 <div class="research-details">
 <h4>Abstract</h4>
 <p>This research proposes a sub-mW ultra-low-power wireless ISAC transceiver, enabling up to 100 Mbps data rates and sub-cm ranging precision. Utilizing S-OOK modulation and Two-Way Ranging (TWR), the system features a digital edge-combining Tx (&lt;0.5 mW) and a non-coherent self-mixing Rx with a Two-Step Vernier TDC (&lt;3 ps resolution) in the 6.5–8.0 GHz band. The integrated single-module architecture also supports seamless switching to standalone radar mode for uncooperative targets.</p>
@@ -66,7 +66,7 @@
 
 <div class="card">
 <div class="sec-head">4. Compound Semiconductor RF IC &amp; High-Reliability Systems</div>
-<img alt="Compound Semiconductor RF IC &amp; High-Reliability Systems" referrerpolicy="no-referrer" src="images/research_theme4-compound-semiconductor.png" style="width:100%; border-radius:12px;"/>
+<img alt="Compound Semiconductor RF IC &amp; High-Reliability Systems" referrerpolicy="no-referrer" src="images/research_theme4-compound-semiconductor.jpg" style="width:100%; border-radius:12px;"/>
 <div class="research-details">
 <h4>Abstract</h4>
 <p>This research focuses on GaN and compound semiconductor RF IC designs engineered for extreme operational environments. By employing linearization techniques and radiation-aware bias compensation circuits, the proposed designs enhance linearity and reliability in power amplifiers and LNAs. These systems leverage wide bandgap characteristics for high-power, high-efficiency RF front-end modules.</p>

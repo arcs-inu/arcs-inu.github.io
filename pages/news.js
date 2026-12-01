@@ -14,7 +14,7 @@
 <p class="justify"><span class="pub-num">[2026.09]</span> Youngchan (undergraduate researcher) received the Outstanding Paper Award at the 26th RF/Analog Workshop for his paper titled “<strong>A 2-Gbps IR-UWB Transmitter Using Hybrid 4-PAM/4-PSK Modulation</strong>.” The paper presented high-order modulation techniques for high-speed, energy-efficient wireless transmission. Congrats to Youngchan on this well-deserved recognition!</p>
 </div>
 <div class="news-card-img-wrap" onclick="openImageModal(this.querySelector('img').src, 'RF/Analog 워크샵 우수논문상 수상')">
-<img alt="RF/Analog Workshop Outstanding Paper Award" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202609_youngchan-award.png"/>
+<img alt="RF/Analog Workshop Outstanding Paper Award" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202609_youngchan-award.jpg"/>
 <span class="zoom-badge">🔍 클릭 확대</span>
 </div>
 </div>
@@ -26,7 +26,7 @@
 <p class="justify"><span class="pub-num">[2026.08]</span> Siwon has been selected for the 2026 Master's Student Research Grant Program (석사과정 연구장려금). The selected research project is titled “<strong>임펄스 기반 다중 배열 수신기를 이용한 고정밀 3차원 위치 추정 시스템 IC 설계</strong>”. Through this research grant, Siwon will receive a total of 12 million KRW from September 2026 to August 2027. Congrats!</p>
 </div>
 <div class="news-card-img-wrap" onclick="openImageModal(this.querySelector('img').src, '석사과정 연구장려금 지원 선정')">
-<img alt="Master's Student Research Grant Program" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202608_siwon-ms-grant.png"/>
+<img alt="Master's Student Research Grant Program" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202608_siwon-ms-grant.jpg"/>
 <span class="zoom-badge">🔍 클릭 확대</span>
 </div>
 </div>
@@ -38,7 +38,7 @@
 <p class="justify"><span class="pub-num">[2026.08]</span> Our research proposal, "<strong>차세대 통신-센싱 융합 환경을 위한 초저전력 3차원 각도·거리 통합추정 임펄스-라디오 UWB 하이브리드 빔포밍 레이다 SoC</strong>," has been selected for the Basic Research Program (기본연구) by the National Research Foundation of Korea (NRF, 한국연구재단). The project will run for 60 months, from September 2026 to August 2031. As our research group's first external project, we hope this will serve as a major stepping stone for our future researches.</p>
 </div>
 <div class="news-card-img-wrap" onclick="openImageModal(this.querySelector('img').src, '개인기초연구사업 기본연구 선정')">
-<img alt="NRF Basic Research Program" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202608_nrf-basic.png"/>
+<img alt="NRF Basic Research Program" class="news-card-img" referrerpolicy="no-referrer" src="images/news_202608_nrf-basic.jpg"/>
 <span class="zoom-badge">🔍 클릭 확대</span>
 </div>
 </div>
