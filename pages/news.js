@@ -3,11 +3,6 @@
 <h2 class="view-title">News</h2>
 <div class="card project-theme">
 <div class="sec-head">[2026]</div>
-
-<div class="pub-item news-entry">
-<p class="justify"><span class="pub-num">[2026.11]</span> Hansun Yu has newly joined our ARCS Lab as an intern. He plans to pursue his Master's degree with us after graduation. We warmly welcome him and wish him a meaningful and rewarding graduate journey.</p>
-</div>
-
 <div class="pub-item news-entry">
 <div class="news-item-with-img">
 <div class="news-text-wrap">

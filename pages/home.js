@@ -23,9 +23,6 @@ Specifically, we build versatile integrated circuits that push performance and e
 <div class="sec-head">Latest News (2026)</div>
 <div style="display:flex; flex-direction:column; gap:16px; font-size:0.95rem; text-align:justify;">
 <div>
-<strong style="color:var(--dodger-vivid);">[2026.11]</strong> Hansun Yu has newly joined our ARCS Lab as an intern. He plans to pursue his Master's degree with us after graduation. We warmly welcome him and wish him a meaningful and rewarding graduate journey.
-</div>
-<div>
 <strong style="color:var(--dodger-vivid);">[2026.09]</strong> Youngchan (undergraduate researcher) received the Outstanding Paper Award at the 26th RF/Analog Workshop for his paper titled “<strong>A 2-Gbps IR-UWB Transmitter Using Hybrid 4-PAM/4-PSK Modulation</strong>.” The paper presented high-order modulation techniques for high-speed, energy-efficient wireless transmission. Congrats to Youngchan on this well-deserved recognition!
 </div>
 <div>
